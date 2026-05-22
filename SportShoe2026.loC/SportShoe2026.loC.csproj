@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SportShoe2026.Data\SportShoe2026.Data.csproj" />
+    <ProjectReference Include="..\SportShoe2026.Service\SportShoe2026.Service.csproj" />
+  </ItemGroup>
+
+</Project>

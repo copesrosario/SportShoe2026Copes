@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="SportShoe2026.Consola/SportShoe2026.Consola.csproj" />
+  <Project Path="SportShoe2026.Data/SportShoe2026.Data.csproj" />
+  <Project Path="SportShoe2026.Entities/SportShoe2026.Entities.csproj" />
+  <Project Path="SportShoe2026.loC/SportShoe2026.loC.csproj" Id="09b6a75a-57c9-40e2-92be-fb1eeae9024c" />
+  <Project Path="SportShoe2026.Service/SportShoe2026.Service.csproj" Id="3872961b-e3f9-4fba-8068-6c9aed1f0f8c" />
+</Solution>
